@@ -1,0 +1,3 @@
+ Mới đây mình có đọc thông tin và gặp được một doanh nhân cùng quê với mình. Ông là Đỗ Trùng Dương - Phó Chủ tịch thường trực Hội đồng Doanh nghiệp và Nhà đầu tư tại thành phố Hồ Chí Minh (HBC) trực thuộc VCCI - Phòng Thương mại và Công nghiệp Việt Nam. Một người trẻ tài giỏi luôn có trách nhiệm, anh còn là người có rất nhiều đóng góp cho xã hội cũng như giúp đỡ những doanh nghiệp trẻ trong giai đoạn doanh nghiệp khó khăn. Các bé rất phấn khởi khi nhận món quà là chiếc xe đạp đến trường, những quyển sách mới giúp các em có động lực hơn khi đến trường.
+ 
+Và còn nhiều điểm cuốn hút từ anh ấy, có thể xem qua: https://trello.com/dotrungduong
